@@ -1,0 +1,10 @@
+# build outputs of ccm.c
+/ccm
+/ccm.old
+/hello
+/hello2
+/bin/
+/lib/*.o
+/utils/obj2c
+/.ccm_cache
+/.ccm_cache.tmp
