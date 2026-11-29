@@ -701,7 +701,7 @@ void ccm_stats(void)
 #endif /* CCM_STATS */
 
 // -----------------------------------------------------------------------------
-// [8] ChildProc
+// ChildProc
 // -----------------------------------------------------------------------------
 bool ccm_childproc_fork(ccm_childproc *cp)
 {
@@ -1520,3 +1520,22 @@ c8* ccm_shift_args(s32 *argc, c8 ***argv)
 }
 
 #endif /* CCM_IMPLEMENTATION */
+
+// -----------------------------------------------------------------------------
+// Emacs Local Variables
+// -----------------------------------------------------------------------------
+/* outline-minor-mode folds the file by section title; the file opens with
+ * every section collapsed (C-c @ C-a shows everything again).
+ *
+ * outline-default-state is not a safe local variable, so Emacs asks once
+ * before applying it. Press ! to remember the answer, or add to your init:
+ *   (add-to-list 'safe-local-variable-values
+ *                '(outline-default-state . outline-show-only-headings))
+ * It must come before the eval line: the mode reads it when it is enabled. */
+/*
+ * Local Variables:
+ * outline-regexp: "// \\(?:\\[[0-9]+\\] \\)?[A-Z][[:alnum:] &]*$"
+ * outline-default-state: outline-show-only-headings
+ * eval: (outline-minor-mode 1)
+ * End:
+ */
